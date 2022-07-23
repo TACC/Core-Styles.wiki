@@ -22,7 +22,7 @@
 1. Build CSS: `npm run build`.
 1. __Confirm there is *no* error output.__
 1. Overwrite previously copied built CSS with copy of newly built CSS:\*†
-    - `rsync -a --delete dist dist.test/`
+    - `rsync -a --delete dist/ dist.test/`
 1. Review diff of `build.test/`'s files in working directory to staging/index.
     - `git diff`
 1. Ensure only _expected differences_‡ appear.
