@@ -10,6 +10,7 @@
 
 1. Checkout `main`:
     - `git checkout main`
+1. Install dependencies: `npm ci`.
 1. Build CSS: `npm run build`.
 1. __Confirm there is *no* error output.__
 1. Copy built CSS to temporary directory for comparison:*
@@ -17,6 +18,7 @@
 1. Add/stage the new `build.test` directory (so you can compare them when it changes):
     - `git add dist.test`
 1. Checkout the branch to test.
+1. Install dependencies: `npm ci`.
 1. Build CSS: `npm run build`.
 1. __Confirm there is *no* error output.__
 1. Overwrite previously copied built CSS with copy of newly built CSS:\*†
