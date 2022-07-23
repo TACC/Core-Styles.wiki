@@ -12,4 +12,7 @@
     1. `npm ci`
     1. `npm run build` — ❗️ verify **no error** occurs
     1. `find dist -type f | wc -l`
-4. Verify same number of files is output as before this PR.
+4. Verify change expected by relevant PR or test goal, e.g.
+    - equal count files as before (if none were to change)
+    - fewer files than before (if some were removed)
+    - more files than before (if some were added)
