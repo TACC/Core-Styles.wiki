@@ -49,4 +49,4 @@ This repo has been maintained at [TACC/Core-Styles] **and** [TACC/tup-ui:/libs/c
 [TACC/Core-Portal]: https://github.com/TACC/Core-Portal
 [TACC/tup-ui]: https://github.com/TACC/tup-ui/
 [TACC/tup-ui:/libs/core-styles]: https://github.com/TACC/tup-ui/tree/main/libs/core-styles
-[TACC/Core-CMS: Locally Develop CMS and Styles]: TACC/Core-CMS/wiki/Locally-Develop-CMS-and-Styles
+[TACC/Core-CMS: Locally Develop CMS and Styles]: https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-Styles
