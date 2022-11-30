@@ -13,8 +13,9 @@ This repo has been maintained at [TACC/Core-Styles] **and** [TACC/tup-ui:/libs/c
 
 ⚠️ Extra steps required to test [TACC/Core-Styles] on [TACC/tup-ui].
 
-- But this challenge exists for [TACC/Core-Styles] and [TACC/Core-CMS] **and** [TACC/Core-Styles] and [TACC/Core-Portal]
-- See [TACC/Core-CMS: Locally Develop CMS and Styles].
+- But this challenge exists for [TACC/Core-Styles] and [TACC/Core-CMS] **and** [TACC/Core-Styles] and [TACC/Core-Portal].
+- Version v1.0.0 (in development, as of 2022-11) will allow more reliable testing before installing on client.
+- Alternatively, see [TACC/Core-CMS: Locally Develop CMS and Styles].
 
 ### B. Maintain Only [TACC/tup-ui:/libs/core-styles](https://github.com/TACC/tup-ui/tree/main/libs/core-styles)
 
