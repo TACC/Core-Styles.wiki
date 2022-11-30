@@ -4,7 +4,7 @@ How to serve built stylesheets and source code to different clients?
 
 Clients Using `/dist` Folder:
 - https://github.com/TACC/tup-ui
-- [TACC/Core-Portal](https://github.com/TACC/Core-Portal)
+- https://github.com/TACC/Core-Portal
 
 Clients Using `/src` Folder:
 - https://github.com/TACC/Core-CMS
