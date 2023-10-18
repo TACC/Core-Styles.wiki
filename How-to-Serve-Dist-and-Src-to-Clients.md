@@ -39,7 +39,7 @@ _high maintenance, premature overhead_
 
 _low barrier to entry_
 
-1. commit both `/src` and /dist`
+1. commit both `/src` and `/dist`
     - ⓧ must suffer noisy diffs
     - ✓ easy to do and understand
     - ✓ easy to replace with future solution
