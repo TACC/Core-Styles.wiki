@@ -12,10 +12,6 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 ### In Client Repo Clone
 
-> [!IMPORTANT]
->
-> In [Core-CMS], develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
-
 1. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
     <sub>Remember this. You will use it "To Revert Changes".</sub>
@@ -25,6 +21,10 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 #### Next Steps in [Core-CMS]
 
 <details><summary>3. Build CMS stylesheets. 4. Collect CMS static assets. 5. Open CMS and test.</summary>
+
+> [!IMPORTANT]
+>
+> Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
 
 3. Build stylesheets e.g.
     | for this **target** CMS | run this command **in Core-CMS** |
