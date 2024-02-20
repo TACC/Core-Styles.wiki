@@ -22,8 +22,7 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 <details><summary>3. Build CMS stylesheets. 4. Collect CMS static assets. 5. Open CMS and test.</summary>
 
-> [!IMPORTANT]
->
+> **Important**<br />
 > Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
 
 3. Build stylesheets e.g.
