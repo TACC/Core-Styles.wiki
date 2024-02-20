@@ -2,13 +2,6 @@
 
 How to serve built stylesheets and source code to different clients?
 
-Clients Using `/dist` Folder:
-- https://github.com/TACC/tup-ui
-- https://github.com/TACC/Core-Portal
-
-Clients Using `/src` Folder:
-- https://github.com/TACC/Core-CMS
-
 ## Options
 
 ### A. ❌ Separate Repo
