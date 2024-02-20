@@ -12,8 +12,9 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 ### In Client Repo Clone
 
-> **Important**
-> Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
+> [!IMPORTANT]
+>
+> In [Core-CMS], develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
 
 1. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
