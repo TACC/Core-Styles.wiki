@@ -14,16 +14,16 @@ This repo has been maintained at [TACC/Core-Styles] **and** [TACC/tup-ui:/libs/c
 ⚠️ Extra steps required to test [TACC/Core-Styles] on [TACC/tup-ui].
 
 - But this challenge exists for [TACC/Core-Styles] and [TACC/Core-CMS] **and** [TACC/Core-Styles] and [TACC/Core-Portal].
-- See [TACC/Core-CMS: Locally Develop CMS and Styles].
+- See [TACC/Core-Styles: Develop with Client Code Simultaneously].
 - Version v1.0.0 (in development, as of 2022-11) will allow more reliable testing before installing on client.
 
-### B. Maintain Only [TACC/tup-ui:/libs/core-styles](https://github.com/TACC/tup-ui/tree/main/libs/core-styles)
+### B. Maintain Only [TACC/tup-ui:/libs/core-styles]
 
 ⚠️ Extra steps required to test [TACC/Core-Styles] on [TACC/tup-ui].
 
 - But this challenge exists for [TACC/Core-Styles] and [TACC/Core-CMS] **and** [TACC/Core-Styles] and [TACC/Core-Portal].
 - Version v1.0.0 (in development, as of 2022-11) will allow more reliable testing before installing on client.
-- See [TACC/Core-CMS: Locally Develop CMS and Styles].
+- See [TACC/Core-Styles: Develop with Client Code Simultaneously].
 
 ⚠️ No simple and reliable way to install from a repo at a sub-directory.
 
@@ -31,7 +31,7 @@ This repo has been maintained at [TACC/Core-Styles] **and** [TACC/tup-ui:/libs/c
 2. [git submodules (team dislike)](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 3. [third-party service (unreliable maintenance)](https://gitpkg.now.sh/)
 
-### C. Maintain Both [TACC/Core-Styles] And [TACC/tup-ui:/libs/core-styles](https://github.com/TACC/tup-ui/tree/main/libs/core-styles)
+### C. Maintain Both [TACC/Core-Styles] And [TACC/tup-ui:/libs/core-styles]
 
 ❌ Syncing architecture changes is common and difficult.
 
@@ -50,5 +50,5 @@ This repo has been maintained at [TACC/Core-Styles] **and** [TACC/tup-ui:/libs/c
 [TACC/Core-CMS]: https://github.com/TACC/Core-CMS
 [TACC/Core-Portal]: https://github.com/TACC/Core-Portal
 [TACC/tup-ui]: https://github.com/TACC/tup-ui/
-[TACC/tup-ui:/libs/core-styles]: https://github.com/TACC/tup-ui/tree/main/libs/core-styles
-[TACC/Core-CMS: Locally Develop CMS and Styles]: https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-Styles
+[TACC/tup-ui:/libs/core-styles]: https://github.com/TACC/tup-ui/tree/core-styles-v0.8.0-beta/libs/core-styles
+[TACC/Core-Styles: Develop with Client Code Simultaneously]: https://github.com/TACC/Core-Styles/wiki/Develop-with-Client-Code-Simultaneously
