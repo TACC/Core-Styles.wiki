@@ -60,7 +60,7 @@ To undo your testing of [Core-Styles] in a client repo:
 ## Archive
 
 > [!IMPORTANT]
-> These unused steps were written for [Core-CMS] development, but the knowledge can be applied to other client repositories.
+> These unused steps were written for [Core-CMS] development, at a time when [Core-Styles] could have remained a `lib/` in [tup-ui], but the knowledge can be applied to other client repositories.
 
 <details><summary>Outdated Instructions</summary>
 
