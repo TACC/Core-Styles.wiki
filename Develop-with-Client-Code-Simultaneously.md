@@ -39,7 +39,7 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 #### Client of [Core-CMS]
 
-<details><summary>Update client Dockerfile to use image of Core-CMS that has version of Core-Styles you want.</summary>
+<details><summary>Update client Dockerfile to use Core-CMS image that has Core-Styles version you want.</summary>
 
 | for this _target CMS_ | follow these instructions |
 | - | - |
