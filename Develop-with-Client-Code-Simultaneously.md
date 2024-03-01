@@ -8,7 +8,7 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 ### First, In [Core-Styles] Clone
 
-1. In a branch appropriate for your development, commit and push changes.
+0. In a branch appropriate for your development, commit and push changes.
 
 ### Then, In Client Repo Clone
 
@@ -37,20 +37,22 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 </details>
 
-#### a Client of [Core-CMS]
+#### Client of [Core-CMS]
 
-Basically, update client Dockerfile to use image of Core-CMS that has version of Core-Styles you want.
+<details><summary>Update client Dockerfile to use image of Core-CMS that has version of Core-Styles you want.</summary>
 
 | for this _target CMS_ | follow these instructions |
 | - | - |
 | [TUP-UI] CMS | https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-TUP-CMS |
 | [Core-CMS-Custom] | undocumented |
 
-#### a Different Client of Core-Styles
+</details>
+
+#### Different Client of [Core-Styles]
 
 Refer to client repo documentation.
 
-#### To Revert Changes
+### Optionally, Revert Changes In Client Repo Clone
 
 To undo your testing of [Core-Styles] in a client repo:
 
