@@ -26,9 +26,9 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 > Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
 
 3. Build stylesheets e.g.
-    | for this **target** CMS | run this command **in Core-CMS** |
+    | for this _target CMS_ | run this command _in [Core-CMS]_ |
     | - | - |
-    | [Core-CMS]<br>[Core-CMS-Custom]<br>[TUP-UI]| `npm run build:css --build-id="$(git describe --always)"` |
+    | [Core-CMS] | `npm run build:css --build-id="$(git describe --always)"` |
     | [Core-CMS-Resources] | `npm run build:css --build-id="$(git describe --always)" --project="__CUSTOM_CMS_DIR_NAME__"`<br><sub>Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom].</sub> |
 4. Collect static assets e.g.\
     `docker exec -it core_cms sh -c "python manage.py collectstatic --no-input"`
@@ -37,7 +37,16 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 </details>
 
-#### Next Steps in Another Client
+#### Next Steps in a Client of [Core-CMS]
+
+Basically, update client Dockerfile to use image of Core-CMS that has version of Core-Styles you want.
+
+| for this _target CMS_ | follow these instructions |
+| - | - |
+| [TUP-UI] CMS | https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-TUP-CMS |
+| [Core-CMS-Custom] | undocumented |
+
+#### Next Steps in a Different Client of Core-Styles
 
 Refer to client repo documentation.
 
