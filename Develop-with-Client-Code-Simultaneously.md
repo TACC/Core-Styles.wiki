@@ -6,11 +6,11 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 ## Steps
 
-### In [Core-Styles] Clone
+### First, In [Core-Styles] Clone
 
 1. In a branch appropriate for your development, commit and push changes.
 
-### In Client Repo Clone
+### Then, In Client Repo Clone
 
 1. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
@@ -18,7 +18,7 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 2. Install [Core-Styles] at your development branch e.g.\
    `npm install --save TACC/Core-Styles#name_of_your_branch`
 
-#### Next Steps in [Core-CMS]
+#### [Core-CMS]
 
 <details><summary>3. Build CMS stylesheets. 4. Collect CMS static assets. 5. Open CMS and test.</summary>
 
@@ -37,7 +37,7 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 </details>
 
-#### Next Steps in a Client of [Core-CMS]
+#### a Client of [Core-CMS]
 
 Basically, update client Dockerfile to use image of Core-CMS that has version of Core-Styles you want.
 
@@ -46,7 +46,7 @@ Basically, update client Dockerfile to use image of Core-CMS that has version of
 | [TUP-UI] CMS | https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-TUP-CMS |
 | [Core-CMS-Custom] | undocumented |
 
-#### Next Steps in a Different Client of Core-Styles
+#### a Different Client of Core-Styles
 
 Refer to client repo documentation.
 
