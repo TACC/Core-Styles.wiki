@@ -4,6 +4,9 @@ Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or 
 
 <sup>\* [Core-CMS] or [Core-CMS-Custom] or [TUP-UI] or [Core-CMS-Resources]</sup>
 
+> [!TIP]
+> If you do not want to push work to test it, then try https://github.com/wclr/yalc instead.
+
 ## Steps
 
 ### First, In [Core-Styles] Clone
